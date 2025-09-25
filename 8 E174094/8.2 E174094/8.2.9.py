@@ -1,0 +1,10 @@
+import math
+
+# Prompt the user to enter the radius of the circle
+radius = float(input("Enter the radius of the circle: "))
+
+# Calculate the area of the circle
+area = math.pi * (radius ** 2)
+
+# Print the area
+print("The area of the circle is:", area)
